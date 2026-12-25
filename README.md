@@ -1,6 +1,10 @@
-# Azure_BigData_ScrewDetection
+<img width="100%" alt="Scrap detection on Azure: camera, IoT Hub, ResNet, Cosmos DB, Power BI." src="https://raw.githubusercontent.com/dupre1/dupre1/main/assets/cover-screws.svg">
 
-# 🔩 Big Data: Scrap Detection – Real-Time Quality Control Pipeline
+# Scrap detection on Azure
+
+**Finds faulty screws while they are being made, not after.** Built on Azure and designed for 1,000 screws a minute. The cost model is part of the work: on material savings alone it would need 25 percentage points less scrap to break even, so the case rests on avoided recalls.
+
+> This repository holds the write-up. The function, the container app and the dashboard file are not included.
 
 An end-to-end Azure cloud architecture for proactive, near-real-time scrap detection in high-volume screw manufacturing — combining computer vision, IoT telemetry, and a Power BI monitoring dashboard.
 
@@ -9,7 +13,7 @@ An end-to-end Azure cloud architecture for proactive, near-real-time scrap detec
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [About the Project](#about-the-project)
 - [Big Data Characteristics (4 Vs)](#big-data-characteristics-4-vs)
@@ -28,7 +32,7 @@ An end-to-end Azure cloud architecture for proactive, near-real-time scrap detec
 
 ---
 
-## 📖 About the Project
+## About the Project
 
 **Scrap Detection** addresses a core challenge in high-volume manufacturing (HVM): conventional quality control is reactive. Defects are detected too late — after significant quantities of faulty parts have already been produced.
 
@@ -43,7 +47,7 @@ The system is designed to process up to **1,000 screws per minute** — the thro
 
 ---
 
-## 📊 Big Data Characteristics (4 Vs)
+## Big Data Characteristics (4 Vs)
 
 | Dimension | Details |
 |-----------|---------|
@@ -54,7 +58,7 @@ The system is designed to process up to **1,000 screws per minute** — the thro
 
 ---
 
-## ✨ Features
+## Features
 
 - 🏭 **Production Simulation** – Azure Function mimics a screw production line, streaming batched JSON telemetry to IoT Hub
 - 📷 **Image Classification** – ResNet-based PyTorch model classifies screw images as "good" or "bad" with confidence scores
@@ -67,7 +71,7 @@ The system is designed to process up to **1,000 screws per minute** — the thro
 
 ---
 
-## 🛠 Tech Stack & Architecture
+## Tech Stack & Architecture
 
 | Component | Technology |
 |-----------|------------|
@@ -109,7 +113,7 @@ The system is designed to process up to **1,000 screws per minute** — the thro
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -252,7 +256,7 @@ Batch_Aggregation = SUMMARIZE(
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 scrap-detection/
@@ -279,7 +283,7 @@ scrap-detection/
 
 ---
 
-## 🤖 ML Model & Data Fusion Logic
+## ML Model & Data Fusion Logic
 
 The classification model uses **Transfer Learning on ResNet** (PyTorch), fine-tuned on the MVTec Anomaly Detection Dataset (screws subset):
 
@@ -303,7 +307,7 @@ Increments on each faulty part → up to 80% maximum
 
 ---
 
-## 💰 Economic Evaluation
+## Economic Evaluation
 
 | Parameter | Value |
 |-----------|-------|
@@ -317,7 +321,7 @@ Increments on each faulty part → up to 80% maximum
 
 ---
 
-## 📊 Monitoring Dashboard
+## Monitoring Dashboard
 
 Three dashboard pages in Power BI:
 
